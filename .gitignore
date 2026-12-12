@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+weights/
+benchmark/
+outputs/
+*.log
+*.silo
+*.pt
+*.pth
+*.zip
+.vscode/
+.DS_Store

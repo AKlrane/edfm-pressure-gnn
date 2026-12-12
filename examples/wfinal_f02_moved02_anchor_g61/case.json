@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "case_id": "wfinal_f02_moved02_anchor_g61",
+  "family_id": "wfinal_f02",
+  "grid_side": 61,
+  "domain_m": 1.0,
+  "matrix_permeability_m2": 1e-14,
+  "pressures_absolute_pa": {
+    "injectionPressure": 30000000.0,
+    "initialPressure": 27500000.0,
+    "fractureInitialPressure": 27500000.0,
+    "producerPressure": 25000000.0
+  },
+  "pressure_difference_pa": 5000000.0,
+  "fracture_count": 80,
+  "variant": "anchor",
+  "scenario": "strong_injector",
+  "split": "test",
+  "pair_id": null,
+  "anchor_case_id": "wfinal_f02_moved02_anchor_g61",
+  "physical_trace_sha256": "c8c6191286fbe8d472d35a28834c40a8291dd3c8ce767ed6953144e39f798c4d",
+  "graph_inputs": "graph_inputs.npz",
+  "reference_pressure": "edfm_reference.npz",
+  "exact_operator": "exact_operator.npz",
+  "input_xml": "input.xml",
+  "geometry_json": "geometry.json",
+  "expected_metrics": "expected_metrics.json",
+  "pressure_scale_pa": 4000000.0,
+  "reference_pressure_representation": "(pressure_pa - initial_pressure_pa) / pressure_scale_pa",
+  "well_reach_fracture_cells": {
+    "injection": 688,
+    "production": 0
+  },
+  "sha256": {
+    "input.xml": "021bcc2261c9e770947a0e2a08d5248cc89bcb684784f3f8b1162a848155e89a",
+    "geometry.json": "7ff430ad35ac6aac45e759f45261e484435590f5b030e477916186e4e3481c51",
+    "graph_inputs.npz": "ffa5b9b1ed897414f70f1f621932ab4d9b2fce99e7f6689f6019feb28a6203ef",
+    "edfm_reference.npz": "8392a044e5bcddb63497f5b58ca7f5b0b89475d95b01afe5bdda248a3e95caa6",
+    "exact_operator.npz": "3d3588bd7dd24f74fa5da31a751a7cd276f648331b429fed81702f9227a235ee",
+    "expected_metrics.json": "05e625de0d9ead58f216cf8a05849531f811402939bc16ae9ebeac18d405476b"
+  },
+  "original_sha256": {
+    "benchmark_input_xml": "021bcc2261c9e770947a0e2a08d5248cc89bcb684784f3f8b1162a848155e89a",
+    "geometry_json": "7ff430ad35ac6aac45e759f45261e484435590f5b030e477916186e4e3481c51",
+    "graph_with_embedded_target": "0eb9e6f8a7cee1a251fd360928dc81808b2e63bd8ae2d5a38b275a94ad38b980",
+    "exact_operator_before_metadata_sanitization": "32da6101adb02af4e373bfa7673f766e2eee5bc2709f055d122b72f48d2e5042",
+    "edfm_pressure_source": "4f946b7af991367823a362a7cbd5a7ff0c4d46633e13fce88a6e1835fa3a5af4"
+  }
+}

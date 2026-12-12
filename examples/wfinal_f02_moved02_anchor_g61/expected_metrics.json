@@ -1,0 +1,8 @@
+{
+  "case_id": "wfinal_f02_moved02_anchor_g61",
+  "evaluation_role": "selected_routed",
+  "route": "specialist",
+  "rmse_mpa": 0.383351360637708,
+  "nrmse_percent": 7.667027212754161,
+  "population": "free matrix nodes at 45 positive output times"
+}

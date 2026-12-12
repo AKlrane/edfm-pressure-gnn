@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.npz binary
+examples/** -text whitespace=cr-at-eol,-blank-at-eof

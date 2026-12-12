@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "architecture": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "post_layers": 1,
+    "checkpoint_spatial": true,
+    "graph_mean_head": true,
+    "time_scale_s": 20
+  },
+  "node_features": 36,
+  "edge_features": 15,
+  "model_pressure_scale_pa": 4000000.0,
+  "routing": {
+    "domain_m": 1.0,
+    "grid_side": 61,
+    "specialist_pressures_pa": {
+      "injectionPressure": 30000000.0,
+      "initialPressure": 27500000.0,
+      "fractureInitialPressure": 27500000.0,
+      "producerPressure": 25000000.0
+    },
+    "matrix_permeability_m2": [
+      1e-15,
+      1e-14
+    ],
+    "maximum_side_min_reach": 100,
+    "minimum_side_max_reach": 20
+  },
+  "weights": {
+    "specialist": {
+      "filename": "epoch_98.pt",
+      "sha256": "8e27d7711d506413a0807ba4293a102802c17fbff58ed082464ceae4a85014dc",
+      "source_sha256": "57a627c5eceb3c581870b70fd064742a7432a671f65aae6749825fe4d49d7156",
+      "epoch": 98,
+      "representation": "model_state_and_epoch; machine-specific training identity omitted, tensors unchanged"
+    },
+    "general": {
+      "filename": "dense_pass_06.pt",
+      "sha256": "b44990b8f6443330f743fef1aee668bc328b2efc4b0e1b149c0ed169c126112f",
+      "source_sha256": "b44990b8f6443330f743fef1aee668bc328b2efc4b0e1b149c0ed169c126112f",
+      "epoch": 6,
+      "representation": "byte-for-byte artifact"
+    }
+  }
+}

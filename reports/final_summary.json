@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "evaluation_role": "selected_routed",
+  "selected_specialist_epoch": 98,
+  "final_checkpoint_sha256": "57a627c5eceb3c581870b70fd064742a7432a671f65aae6749825fe4d49d7156",
+  "general_checkpoint_sha256": "b44990b8f6443330f743fef1aee668bc328b2efc4b0e1b149c0ed169c126112f",
+  "original_source_sha256": {
+    "original_benchmark_plan_sha256": "b8c37188d0ab8aff39c86b7407e2813437e20851c6986edc308d7f411522926c",
+    "original_converted_manifest_sha256": "90d6f182165187c438aff1a6bb3ce199c99110466893030c294df0e390fb4141",
+    "original_frozen_evaluation_sha256": "65b1024de2957149485035cf08e0032fbec99732975ef799ba2c75641193c34f"
+  },
+  "aggregate": {
+    "cases": 48,
+    "families": 30,
+    "below_10": 29,
+    "below_5": 2,
+    "median": 8.610970506540685,
+    "p90": 19.506990311477864,
+    "maximum": 24.190732903726705,
+    "family_equal_rms": 11.520540346130128,
+    "family_bootstrap_ci95": [
+      9.603963879714165,
+      13.476165013982364
+    ],
+    "median_rmse_mpa": 0.4305485253270342,
+    "median_early_nrmse": 9.788001457930774,
+    "arithmetic_mean_nrmse_percent": 10.706764501677076,
+    "best_case_nrmse_percent": 4.66574810538632
+  },
+  "case_counts_by_route": {
+    "general": 28,
+    "specialist": 20
+  },
+  "specialist_route_cases_below_10": 18,
+  "scope": "30 held-out 1 m fracture geometries, 48 cases, fixed topology routing",
+  "metrics_population": "free matrix nodes at 45 positive output times, actual injection-production pressure span",
+  "paired_response": {
+    "permeability": {
+      "cases": 6,
+      "families": 6,
+      "median_rmse_mpa": 0.29478635238242284,
+      "median_edfm_rms_mpa": 0.40006488425690945,
+      "better_than_zero_count": 3,
+      "median_amplitude_ratio": 0.5863881381246759,
+      "median_cosine": 0.3485568385689519
+    },
+    "initial_pressure": {
+      "cases": 3,
+      "families": 3,
+      "median_rmse_mpa": 0.7012893734563515,
+      "median_edfm_rms_mpa": 0.1790919946251194,
+      "better_than_zero_count": 0,
+      "median_amplitude_ratio": 4.2204549172598025,
+      "median_cosine": 0.47322133075724404
+    },
+    "pressure_span": {
+      "cases": 3,
+      "families": 3,
+      "median_rmse_mpa": 0.2962589906724686,
+      "median_edfm_rms_mpa": 0.29768012265342053,
+      "better_than_zero_count": 2,
+      "median_amplitude_ratio": 0.016715911404299944,
+      "median_cosine": 0.29327380634404215
+    }
+  },
+  "outputs": {
+    "case_scores": "blind48_metrics.csv",
+    "pair_summary": "paired_response_summary.csv",
+    "pair_scores": "paired_response_metrics.csv",
+    "mesh_pairs": "mesh_pair_metrics.csv",
+    "median_case_figure": "median_pressure.png",
+    "worst_case_figure": "worst_pressure.png"
+  }
+}

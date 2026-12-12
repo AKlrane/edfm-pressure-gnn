@@ -1,0 +1,10 @@
+name: edfm-pressure-gnn
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==1.24.3
+      - scipy==1.13.1
+      - torch==2.2.0
